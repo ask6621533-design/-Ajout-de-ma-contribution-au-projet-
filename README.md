@@ -1,2 +1,32 @@
-# -Ajout-de-ma-contribution-au-projet-
-Projet académique de Licence 3 MIAGE visant la conception et le développement d’une plateforme e-commerce basée sur Django, PostgreSQL et GitHub, intégrant l’authentification, la gestion des produits, des commandes et un tableau de bord d’administration.
+## Fonctionnalités
+
+✔ Authentification des utilisateurs
+
+✔ Gestion des produits
+
+✔ Gestion des catégories
+
+✔ Gestion du panier
+
+✔ Gestion des commandes
+
+✔ Tableau de bord administrateur
+
+✔ Notifications
+
+## Équipe du projet
+
+- Chef de projet : Nom du responsable
+- Développeur Backend : Nom
+- Développeur Frontend : Nom
+- Documentation et tests : Aboubacar Sidiki Koné
+
+## Contribution personnelle
+
+Dans le cadre de ce projet, j'ai participé à :
+
+- L'analyse fonctionnelle du système
+- La rédaction de la documentation
+- Les tests fonctionnels
+- Le suivi du projet sur GitHub
+- La participation à la rédaction du rapport
